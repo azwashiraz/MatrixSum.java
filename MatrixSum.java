@@ -18,8 +18,6 @@ public class MatrixSum {
                 matrix[i][j] = sc.nextInt();
             }
         }
-
-        // Row sums
         System.out.println("\nSum of Rows:");
         for(int i = 0; i < n; i++) {
             int rowSum = 0;
@@ -28,8 +26,6 @@ public class MatrixSum {
             }
             System.out.println("Row " + (i+1) + " Sum = " + rowSum);
         }
-
-        // Column sums
         System.out.println("\nSum of Columns:");
         for(int j = 0; j < n; j++) {
             int colSum = 0;
@@ -38,8 +34,6 @@ public class MatrixSum {
             }
             System.out.println("Column " + (j+1) + " Sum = " + colSum);
         }
-
-        // Diagonal sums
         int forwardDiagonal = 0;
         int reverseDiagonal = 0;
 
